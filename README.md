@@ -1,7 +1,7 @@
-# The Snooze Treaty
+# Half-Finished Cup Day
 
-[![make.fun](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496.svg)](https://make.fun/bounty/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496)
-![rank](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/Tomjerry198007/makefun-1214/rank.svg)
-![reward](https://make.fun/badge/u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496/Tomjerry198007/makefun-1214/reward.svg)
+[![make.fun](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
+![rank](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/Tomjerry198007/makefun-1214/rank.svg)
+![reward](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/Tomjerry198007/makefun-1214/reward.svg)
 
-This entry lets the alarm clock plead its case: it rang, negotiations happened, five minutes were won. Running `main.py` writes that defense to `/output/entry.txt`.
+A one-line holiday proclamation honoring reheated tea drunk standing up. The program writes the celebration instructions to `/output/entry.txt`.

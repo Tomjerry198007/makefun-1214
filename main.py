@@ -1,17 +1,17 @@
-"""Produce the alarm clock's treaty defense as the entry text."""
-import os
+"""Announce the tiny tea holiday invented for today."""
+from pathlib import Path
 
-DEFENSE = (
-    "I did ring — you negotiated like a hostage negotiator, won five "
-    "more minutes, and I respected the treaty."
+HOLIDAY = (
+    "National Half-Finished Cup Day: reheat yesterday's tea, drink it "
+    "standing up, and call the pause a ceremony."
 )
 
 
-# Treaty honored, snooze granted, entry filed.
-def main() -> None:
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
-        handle.write(DEFENSE)
+# Raise the reheated cup; the ceremony is officially open.
+def celebrate() -> None:
+    destination = Path("/output/entry.txt")
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    destination.write_text(HOLIDAY, encoding="utf-8")
 
 
-main()
+celebrate()

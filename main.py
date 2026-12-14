@@ -1,17 +1,18 @@
-"""Announce the tiny tea holiday invented for today."""
-from pathlib import Path
+"""Write the short-answer essay joke about AI assistants."""
+import pathlib
 
-HOLIDAY = (
-    "National Half-Finished Cup Day: reheat yesterday's tea, drink it "
-    "standing up, and call the pause a ceremony."
+JOKE = (
+    "My AI assistant remembers everything except that I asked for a "
+    "short answer, so now we both pretend the essay was my idea."
 )
 
 
-# Raise the reheated cup; the ceremony is officially open.
-def celebrate() -> None:
-    destination = Path("/output/entry.txt")
-    destination.parent.mkdir(parents=True, exist_ok=True)
-    destination.write_text(HOLIDAY, encoding="utf-8")
+def run() -> None:
+    folder = pathlib.Path("/output")
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "entry.txt").write_text(JOKE, encoding="utf-8")
 
 
-celebrate()
+if __name__ == "__main__":
+    # Short answer requested; essay delivered anyway.
+    run()

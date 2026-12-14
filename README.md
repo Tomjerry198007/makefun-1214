@@ -1,7 +1,7 @@
-# The Essay Was My Idea
+# Responsible, Therefore Late
 
-[![make.fun](https://make.fun/badge/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589.svg)](https://make.fun/bounty/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
-![rank](https://make.fun/badge/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589/Tomjerry198007/makefun-1214/rank.svg)
-![reward](https://make.fun/badge/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589/Tomjerry198007/makefun-1214/reward.svg)
+[![make.fun](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb.svg)](https://make.fun/bounty/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb)
+![rank](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/Tomjerry198007/makefun-1214/rank.svg)
+![reward](https://make.fun/badge/u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb/Tomjerry198007/makefun-1214/reward.svg)
 
-Life with an AI assistant that remembers everything except brevity, compressed into a single line written to `/output/entry.txt` by `main.py`.
+Traffic behaved, departure was punctual, and then the stove demanded a return trip. `main.py` writes this excuse to `/output/entry.txt`.

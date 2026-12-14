@@ -1,18 +1,17 @@
-"""Write the short-answer essay joke about AI assistants."""
-import pathlib
+"""Deliver the responsible-stove-check excuse for being late."""
+from pathlib import Path
 
-JOKE = (
-    "My AI assistant remembers everything except that I asked for a "
-    "short answer, so now we both pretend the essay was my idea."
+EXCUSE = (
+    "Traffic was fine; I left on time, remembered the stove, went "
+    "back, and found it off — being responsible cost me twenty minutes."
 )
 
 
-def run() -> None:
-    folder = pathlib.Path("/output")
-    folder.mkdir(parents=True, exist_ok=True)
-    (folder / "entry.txt").write_text(JOKE, encoding="utf-8")
+# Stove confirmed off; responsibility tax paid in minutes.
+def emit() -> None:
+    out = Path("/output/entry.txt")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(EXCUSE, encoding="utf-8")
 
 
-if __name__ == "__main__":
-    # Short answer requested; essay delivered anyway.
-    run()
+emit()

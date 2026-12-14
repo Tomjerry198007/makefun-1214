@@ -1,18 +1,17 @@
-"""Emit the fridge-shoe apology line for the late-excuse contest."""
-from pathlib import Path
+"""Produce the alarm clock's treaty defense as the entry text."""
+import os
 
-APOLOGY = (
-    "Sorry I'm late — my daughter hid one shoe, then proudly found it "
-    "in the fridge, and I had to applaud the investigation."
+DEFENSE = (
+    "I did ring — you negotiated like a hostage negotiator, won five "
+    "more minutes, and I respected the treaty."
 )
 
 
-def deliver() -> None:
-    target = Path("/output/entry.txt")
-    target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(APOLOGY, encoding="utf-8")
+# Treaty honored, snooze granted, entry filed.
+def main() -> None:
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(DEFENSE)
 
 
-if __name__ == "__main__":
-    # The investigation deserved its applause; now file the apology.
-    deliver()
+main()
